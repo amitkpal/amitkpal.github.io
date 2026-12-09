@@ -9,6 +9,7 @@
     text: 
     url: 
   current: false
+  upcoming: false
   note: "Modified to PH1030"
 
 - code: PH1130
@@ -25,6 +26,7 @@
     text: 
     url: 
   current: false
+  upcoming: false
   note:
 
 - code: PH3601
@@ -38,6 +40,7 @@
     text: 
     url: 
   current: false
+  upcoming: false
   note: 
 
 
@@ -50,6 +53,7 @@
     text: 
     url: 
   current: false
+  upcoming: false
   note:
 
 - code: PH5007
@@ -63,6 +67,7 @@
     text: "Lecture Notes"
     url: /teaching/ph5007/
   current: false
+  upcoming: false
   note:
 
 - code: PH5008
@@ -74,6 +79,7 @@
     text: 
     url: 
   current: false
+  upcoming: true
   note:
 
 - code: PH5606
@@ -85,6 +91,7 @@
     text: 
     url: 
   current: false
+  upcoming: false
   note: 
 
 
@@ -100,6 +107,7 @@
     text: 
     url: 
   current: false
+  upcoming: false
   note:
 
 
@@ -113,6 +121,7 @@
     text: 
     url: 
   current: false
+  upcoming: false
   note: 
 
 
@@ -125,6 +134,7 @@
     text: 
     url: 
   current: false
+  upcoming: false
   note: 
 
 
@@ -137,4 +147,5 @@
     text: 
     url: 
   current: false
+  upcoming: false
   note:
