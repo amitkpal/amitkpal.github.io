@@ -54,7 +54,7 @@
 
 - code: PH5007
   title: Quantum Mechanics I
-  programme: MSc Physics Core
+  programme: "MSc Physics Core / PhD"
   years:
     - {year: 2022, semester: August Semester}
     - {year: 2023, semester: August Semester}
@@ -67,7 +67,7 @@
 
 - code: PH5008
   title: Quantum Mechanics II
-  programme: MSc Physics Core
+  programme: "MSc Physics Core / PhD"
   years:
     - {year: 2027, semester: January Semester}
   materials:
@@ -78,7 +78,7 @@
 
 - code: PH5606
   title: Quantum Information and Computation
-  programme: MSc Physics Elective
+  programme: "MSc Physics Elective / PhD"
   years:
     - {year: 2026, semester: August Semester}   # not in the PDF: inferred because current is true; delete if wrong
   materials:
@@ -91,7 +91,7 @@
 
 - code: PH5610
   title: Quantum Information and Many-Body Systems
-  programme: MSc Physics Elective
+  programme: "MSc Physics Elective / PhD"
   years:
     - {year: 2020, semester: August Semester}
     - {year: 2021, semester: August Semester}
@@ -105,8 +105,7 @@
 
 - code: PH5621
   title: Quantum Optics
-  programme: MSc Physics Elective
-  years:
+  programme: "MSc Physics Elective / PhD"
     - {year: 2023, semester: January Semester}
     - {year: 2025, semester: January Semester}
   materials:
@@ -118,7 +117,7 @@
 
 - code: PH6004
   title: Exploring Quantum Spin Models using Python
-  programme: MSc Physics Elective
+  programme: "MSc Physics Elective / PhD"
   years:
     - {year: 2022, semester: August Semester}
   materials:
@@ -130,7 +129,7 @@
 
 - code: PH6604
   title: Introduction to Open Quantum Systems
-  programme: MSc Physics Elective
+  programme: "MSc Physics Elective / PhD"
   years:
     - {year: 2026, semester: January Semester}
   materials:
