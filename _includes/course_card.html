@@ -24,10 +24,14 @@
   <div class="course-meta">
     <strong>Programme:</strong>
     {{ c.programme }}
-    {% if runs > 0 or c.upcoming %}
+    {% if runs > 0 %}
     <br>
     <strong>Offered:</strong>
-    {% if runs > 0 %}{% if runs == 1 %}once{% else %}{{ runs }} times{% endif %}{% endif %}{% if runs > 0 and c.upcoming %} &middot; {% endif %}{% if c.upcoming %}<span class="offered-next">In next semester</span>{% endif %}
+    {% if runs == 1 %}once{% else %}{{ runs }} times{% endif %}
+    {% endif %}
+    {% if c.upcoming %}
+    <br>
+    <span class="offered-next">Will run in next semester</span>
     {% endif %}
     {% if c.note %}
     <br>
