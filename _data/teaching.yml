@@ -24,7 +24,7 @@
   materials:
     text: 
     url: 
-  current: true
+  current: false
   note:
 
 - code: PH3601
@@ -64,7 +64,17 @@
     url: /teaching/ph5007/
   current: false
   note:
-  
+
+- code: PH5008
+  title: Quantum Mechanics II
+  programme: MSc Physics Core
+  years:
+    - {year: 2027, semester: January Semester}
+  materials:
+    text: 
+    url: 
+  current: false
+  note:
 
 - code: PH5606
   title: Quantum Information and Computation
@@ -74,7 +84,7 @@
   materials:
     text: 
     url: 
-  current: true
+  current: false
   note: 
 
 
