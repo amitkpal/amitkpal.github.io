@@ -74,7 +74,7 @@
   title: Quantum Mechanics II
   programme: "MSc Physics Core / PhD"
   years:
-    - {year: 2027, semester: January Semester}
+    #- {year: 2027, semester: January Semester}
   materials:
     text: 
     url: 
