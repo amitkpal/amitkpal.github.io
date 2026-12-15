@@ -1,28 +1,13 @@
-{% assign c = include.course %}
-{% assign res_url = c.materials.url | default: "" %}
-{% assign runs = c.years | size %}
-<div class="teaching-item">
-  <div class="course-head">
-    <div class="course-title">
-      {% if res_url != "" %}
-        <strong><a href="{{ res_url }}">{{ c.code }}: {{ c.title }}</a></strong>
-      {% else %}
-        <strong>{{ c.code }}: {{ c.title }}</strong>
-      {% endif %}
-    </div>
-    {% if c.current or res_url != "" %}
-    <div class="course-side">
-      {% if c.current %}
-      <span class="term-pill term-pill--current"><span class="term-pill__dot"></span>Currently Running</span>
-      {% endif %}
-      {% if res_url != "" %}
-      <a class="btn-resources" href="{{ res_url }}">{{ c.materials.text | default: "Resources" }} <span aria-hidden="true">&rarr;</span></a>
-      {% endif %}
-    </div>
-    {% endif %}
-  </div>
-  <div class="course-meta">
-    {{ c.programme }}{% if runs > 0 %} &middot; Offered {% if runs == 1 %}once{% else %}{{ runs }} times{% endif %}{% endif %}{% if c.note %} &middot; <em>{{ c.note }}</em>{% endif %}
-    {% if c.upcoming %}<br><span class="offered-next">Will run in next semester</span>{% endif %}
-  </div>
-</div>
+{% assign s = include.subject %}
+{% assign dir = "/files/notes/" | append: s.slug | append: "/" %}
+{% assign cand = site.static_files | where_exp: "f", "f.path contains dir" | where_exp: "f", "f.extname != '.md'" %}
+{% assign n = 0 %}
+{% for f in cand %}
+  {% assign rest = f.path | remove_first: dir %}
+  {% unless rest contains "/" %}{% assign n = n | plus: 1 %}{% endunless %}
+{% endfor %}
+<a class="notes-card" href="{{ '/teaching/notes/' | append: s.slug | append: '/' | relative_url }}">
+  <span class="notes-card__title">{{ s.title }}</span>
+  {% if s.description and s.description != "" %}<span class="notes-card__desc">{{ s.description }}</span>{% endif %}
+  <span class="notes-card__count">{% if n == 0 %}Coming soon{% elsif n == 1 %}1 PDF{% else %}{{ n }} PDFs{% endif %} <span aria-hidden="true">&rarr;</span></span>
+</a>
