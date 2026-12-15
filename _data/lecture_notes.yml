@@ -1,0 +1,10 @@
+# One entry per subject. "slug" must match:
+#   - the folder of PDFs:   files/notes/<slug>/
+#   - the subject page:     _pages/notes/<slug>.md
+- slug: quantum-mechanics
+  title: Quantum Mechanics
+  description: Lecture notes on Quantum Mechanics, developed over teaching Quantum Mechanics I and II. These notes are a work in progress and will be updated occasionally.
+
+#- slug: quantum-information
+#  title: Quantum Information
+#  description: Notes on qubits, entanglement, quantum channels and quantum computation.
