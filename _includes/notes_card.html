@@ -1,13 +1,5 @@
 {% assign s = include.subject %}
-{% assign dir = "/files/notes/" | append: s.slug | append: "/" %}
-{% assign cand = site.static_files | where_exp: "f", "f.path contains dir" | where_exp: "f", "f.extname != '.md'" %}
-{% assign n = 0 %}
-{% for f in cand %}
-  {% assign rest = f.path | remove_first: dir %}
-  {% unless rest contains "/" %}{% assign n = n | plus: 1 %}{% endunless %}
-{% endfor %}
 <a class="notes-card" href="{{ '/teaching/notes/' | append: s.slug | append: '/' | relative_url }}">
   <span class="notes-card__title">{{ s.title }}</span>
   {% if s.description and s.description != "" %}<span class="notes-card__desc">{{ s.description }}</span>{% endif %}
-  <span class="notes-card__count">{% if n == 0 %}Coming soon{% elsif n == 1 %}1 PDF{% else %}{{ n }} PDFs{% endif %} <span aria-hidden="true">&rarr;</span></span>
 </a>
