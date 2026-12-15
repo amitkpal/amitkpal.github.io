@@ -1,0 +1,3 @@
+# id = the value used in "taught:" in teaching.yml; name = shown in "Taught at <name>"
+- id: iitpalakkad
+  name: IIT Palakkad
