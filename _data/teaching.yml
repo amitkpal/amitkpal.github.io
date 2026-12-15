@@ -11,6 +11,7 @@
   current: false
   upcoming: false
   note: "Modified to PH1030"
+  taught: iitpkd
 
 - code: PH1130
   title: Physics Lab
@@ -28,6 +29,7 @@
   current: false
   upcoming: false
   note:
+  taught: iitpkd
 
 - code: PH3601
   title: Quantum Mechanics for Engineers
@@ -42,6 +44,7 @@
   current: false
   upcoming: false
   note: 
+  taught: iitpkd
 
 
 - code: PH3602
@@ -55,6 +58,7 @@
   current: false
   upcoming: false
   note:
+  taught: iitpkd
 
 - code: PH5007
   title: Quantum Mechanics I
@@ -69,6 +73,7 @@
   current: false
   upcoming: false
   note:
+  taught: iitpkd
 
 - code: PH5008
   title: Quantum Mechanics II
@@ -81,6 +86,7 @@
   current: false
   upcoming: true
   note:
+  taught: iitpkd
 
 - code: PH5606
   title: Quantum Information and Computation
@@ -93,6 +99,7 @@
   current: false
   upcoming: false
   note: 
+  taught: iitpkd
 
 
 
@@ -109,6 +116,7 @@
   current: false
   upcoming: false
   note:
+  taught: iitpkd
 
 
 - code: PH5621
@@ -123,6 +131,7 @@
   current: false
   upcoming: false
   note: 
+  taught: iitpkd
 
 
 - code: PH6004
@@ -136,6 +145,7 @@
   current: false
   upcoming: false
   note: 
+  taught: iitpkd
 
 
 - code: PH6604
@@ -149,3 +159,4 @@
   current: false
   upcoming: false
   note:
+  taught: iitpkd
