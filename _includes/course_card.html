@@ -1,23 +1,13 @@
 {% assign c = include.course %}
-{% assign res_url = c.materials.url | default: "" %}
 {% assign runs = c.years | size %}
 <div class="teaching-item">
   <div class="course-head">
     <div class="course-title">
-      {% if res_url != "" %}
-        <strong><a href="{{ res_url }}">{{ c.code }}: {{ c.title }}</a></strong>
-      {% else %}
-        <strong>{{ c.code }}: {{ c.title }}</strong>
-      {% endif %}
+      <strong>{{ c.code }}: {{ c.title }}</strong>
     </div>
-    {% if c.current or res_url != "" %}
+    {% if c.current %}
     <div class="course-side">
-      {% if c.current %}
       <span class="term-pill term-pill--current"><span class="term-pill__dot"></span>Currently Running</span>
-      {% endif %}
-      {% if res_url != "" %}
-      <a class="btn-resources" href="{{ res_url }}">{{ c.materials.text | default: "Resources" }} <span aria-hidden="true">&rarr;</span></a>
-      {% endif %}
     </div>
     {% endif %}
   </div>
