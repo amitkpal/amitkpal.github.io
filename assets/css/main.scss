@@ -468,6 +468,15 @@ a:active {
 .notes-back { margin: 0 0 0.5rem; font-size: 0.9rem; }
 
 /* Compact course cards */
+
+
+.course-group-title {
+  margin: 1.4rem 0 0.7rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--global-text-color-light);
+}
+
 .teaching-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
