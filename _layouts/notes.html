@@ -1,0 +1,52 @@
+---
+layout: default
+author_profile: true
+---
+
+{% include base_path %}
+
+{% assign subj = nil %}
+{% for x in site.data.lecture_notes %}
+  {% if x.slug == page.subject %}{% assign subj = x %}{% endif %}
+{% endfor %}
+
+{% assign dir = "/files/notes/" | append: page.subject | append: "/" %}
+{% assign cand = site.static_files | where_exp: "f", "f.path contains dir" | where_exp: "f", "f.extname != '.md'" | sort: "path" %}
+{% assign found = "" | split: "" %}
+{% for f in cand %}
+  {% assign rest = f.path | remove_first: dir %}
+  {% unless rest contains "/" %}{% assign found = found | push: f %}{% endunless %}
+{% endfor %}
+
+<div id="main" role="main">
+  {% include sidebar.html %}
+
+  <article class="page">
+    <div class="page__inner-wrap">
+      <header>
+        <p class="notes-back"><a href="{{ '/teaching/#lecture-notes' | relative_url }}">&larr; All lecture notes</a></p>
+        <h1 class="page__title">{% if subj %}{{ subj.title }}{% else %}{{ page.title }}{% endif %}</h1>
+        {% if subj.description and subj.description != "" %}<p class="course-page__meta">{{ subj.description }}</p>{% endif %}
+      </header>
+
+      <section class="page__content">
+        {{ content }}
+
+        {% if found.size > 0 %}
+        <ul class="resource-list">
+          {% for f in found %}
+          <li>
+            <a href="{{ f.path | relative_url }}">
+              {{ f.basename | replace: "-", " " | replace: "_", " " }}
+              <span class="resource-ext">{{ f.extname | remove: "." | upcase }}</span>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <p class="course-page__meta">Notes for this subject will be added soon.</p>
+        {% endif %}
+      </section>
+    </div>
+  </article>
+</div>
