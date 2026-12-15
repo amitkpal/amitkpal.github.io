@@ -1,0 +1,12 @@
+{% assign list = include.list %}
+{% if list.size > 0 %}
+<h3 class="course-group-title">{{ include.title }}</h3>
+<div class="teaching-list">
+{% for course in list %}{% if course.current %}
+  {% include course_card.html course=course %}
+{% endif %}{% endfor %}
+{% for course in list %}{% unless course.current %}
+  {% include course_card.html course=course %}
+{% endunless %}{% endfor %}
+</div>
+{% endif %}
