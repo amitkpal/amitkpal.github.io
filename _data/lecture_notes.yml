@@ -2,8 +2,8 @@
 #   - the folder of PDFs:   files/notes/<slug>/
 #   - the subject page:     _pages/notes/<slug>.md
 - slug: quantum-mechanics
-  title: Quantum Mechanics
-  description: Lecture notes on Quantum Mechanics, developed over teaching Quantum Mechanics I and II. These notes are still growing. Check back every now and then for new material and improvements.
+  title: Selectd Topics in Quantum Mechanics
+  description: "Lecture notes on selected topics in Quantum Mechanics, developed over teaching Quantum Mechanics I and II. These notes are still growing. Check back every now and then for new material and improvements.
 
 #- slug: quantum-information
 #  title: Quantum Information
